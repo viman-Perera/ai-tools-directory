@@ -1,0 +1,116 @@
+============================================================
+NEW REAL AI MODELS TO ADD TO AIZY DIRECTORY
+============================================================
+(These modules are NOT currently in your database)
+
+1. Grok 3 (xAI)
+--------------------------------------------------
+Provider: xAI
+Description: xAI's most advanced model with real-time access to X data. Delivers state-of-the-art coding, math, and general reasoning.
+Context Length: 128K tokens
+Speed Score: 7/10
+Accuracy Score: 9/10
+Pricing: Included with X Premium
+Strengths: Real-time search, unrestricted persona, top-tier coding
+Best Use Case: Real-time event research, complex reasoning
+
+2. o3-mini (OpenAI)
+--------------------------------------------------
+Provider: OpenAI
+Description: A highly efficient reasoning model designed to "think" before generating answers. Extremely fast at complex logic and coding.
+Context Length: 128K tokens
+Speed Score: 9/10
+Accuracy Score: 9/10
+Pricing: $1.10/1M input tokens
+Strengths: Step-by-step reasoning, STEM problem solving, affordable
+Best Use Case: Math, deep coding debugging, complex logic
+
+3. DeepSeek-R1 (DeepSeek)
+--------------------------------------------------
+Provider: DeepSeek
+Description: An open-weights reasoning model that rivals OpenAI's o1 but runs highly efficiently. Excellent for self-hosting and complex tasks.
+Context Length: 128K tokens
+Speed Score: 8/10
+Accuracy Score: 9/10
+Pricing: Free (Open Weights) / API is cheap
+Strengths: Transparency, open constraints, high-level reasoning
+Best Use Case: Self-hosted enterprise reasoning, local AI logic
+
+4. Claude 3.5 Haiku (Anthropic)
+--------------------------------------------------
+Provider: Anthropic
+Description: Anthropic's fastest and most affordable model. Achieves performance similar to Claude 3 Opus but operates at near-instant speeds.
+Context Length: 200K tokens
+Speed Score: 10/10
+Accuracy Score: 7/10
+Pricing: From $1/1M input tokens
+Strengths: Blazing fast, huge context window, great API pricing
+Best Use Case: Real-time chatbots, quick document summarization
+
+5. Gemini 2.0 Flash (Google)
+--------------------------------------------------
+Provider: Google
+Description: Google's next-generation lightweight model featuring advanced multimodal (native audio/video) support and exceptionally low latency.
+Context Length: 1M tokens
+Speed Score: 9/10
+Accuracy Score: 8/10
+Pricing: Paid / Freemium
+Strengths: Massive context window, native video/audio understanding
+Best Use Case: Analyzing 1-hour videos, giant PDF processing
+
+6. Llama 3.3 70B (Meta)
+--------------------------------------------------
+Provider: Meta
+Description: Meta's highly optimized open-source model that delivers 400B-class performance in a much smaller, cheaper to run 70B package.
+Context Length: 128K tokens
+Speed Score: 8/10
+Accuracy Score: 8/10
+Pricing: Free (Open Source)
+Strengths: Easy to run locally, phenomenal cost-to-performance ratio
+Best Use Case: Open-source enterprise deployments, RP chatbots
+
+7. Command R+ (Cohere)
+--------------------------------------------------
+Provider: Cohere
+Description: An enterprise-focused model specifically trained for advanced RAG (Retrieval-Augmented Generation) and tool use across multiple languages.
+Context Length: 128K tokens
+Speed Score: 7/10
+Accuracy Score: 8/10
+Pricing: Paid API
+Strengths: Built-in citation generation, enterprise RAG workflows
+Best Use Case: Internal company wikis, customer support bots
+
+8. Qwen 2.5 Max (Alibaba Cloud)
+--------------------------------------------------
+Provider: Alibaba Cloud
+Description: The most advanced open-weights model from Alibaba. Competes blow-for-blow with GPT-4o in benchmarks and excels in coding.
+Context Length: 1M tokens
+Speed Score: 8/10
+Accuracy Score: 9/10
+Pricing: Open Source / Paid API
+Strengths: Phenomenal multilingual support, math, coding
+Best Use Case: Asian language translation, global coding apps
+
+9. Phi-3-Mini (Microsoft)
+--------------------------------------------------
+Provider: Microsoft
+Description: Microsoft's incredibly powerful Small Language Model (SLM). It's so small it can run natively on smartphones without internet.
+Context Length: 128K tokens
+Speed Score: 10/10
+Accuracy Score: 6/10
+Pricing: Free (Open Source)
+Strengths: Runs fully offline, zero API costs, very low memory footprint
+Best Use Case: On-device mobile AI, offline PC apps
+
+START IMPORT SQL FOR THESE MODELS:
+--------------------------------------------------
+INSERT INTO models (name, slug, provider, description, speed_score, accuracy_score, context_length, pricing_info, pricing_type, strengths, weaknesses, best_use_case) VALUES 
+('Grok 3', 'grok-3', 'xAI', 'xAI\'s most advanced model with real-time access to X data. Delivers state-of-the-art coding, math, and general reasoning.', 7, 9, '128K tokens', 'Included with X Premium', 'Paid', 'Real-time search, unrestricted persona, top-tier coding', 'Requires X subscription', 'Real-time event research, complex reasoning'),
+('o3-mini', 'o3-mini', 'OpenAI', 'A highly efficient reasoning model designed to think before generating answers. Extremely fast at complex logic and coding.', 9, 9, '128K tokens', '$1.10/1M input tokens', 'Paid', 'Step-by-step reasoning, STEM problem solving, affordable', 'Lacks native image generation', 'Math, deep coding debugging, complex logic'),
+('DeepSeek-R1', 'deepseek-r1', 'DeepSeek', 'An open-weights reasoning model that rivals OpenAI\'s o1 but runs highly efficiently.', 8, 9, '128K tokens', 'Free (Open Weights)', 'Free', 'Transparency, open constraints, high-level reasoning', 'No multimodal capabilities yet', 'Self-hosted enterprise reasoning, local AI logic'),
+('Claude 3.5 Haiku', 'claude-35-haiku', 'Anthropic', 'Anthropic\'s fastest and most affordable model.', 10, 7, '200K tokens', 'From $1/1M input tokens', 'Paid', 'Blazing fast, huge context window, great API pricing', 'Not meant for highly complex reasoning', 'Real-time chatbots, quick document summarization'),
+('Gemini 2.0 Flash', 'gemini-20-flash', 'Google', 'Google\'s next-generation lightweight model featuring advanced multimodal support.', 9, 8, '1M tokens', 'Paid / Freemium', 'Freemium', 'Massive context window, native video/audio understanding', 'Can hallucinate on highly ambiguous prompts', 'Analyzing 1-hour videos, giant PDF processing'),
+('Llama 3.3 70B', 'llama-33-70b', 'Meta', 'Meta\'s highly optimized open-source model that delivers 400B-class performance in a 70B package.', 8, 8, '128K tokens', 'Free (Open Source)', 'Free', 'Easy to run locally, phenomenal cost-to-performance ratio', 'Hardware heavy to run locally', 'Open-source enterprise deployments, RP chatbots'),
+('Command R+', 'command-r-plus', 'Cohere', 'An enterprise-focused model specifically trained for advanced RAG and tool use.', 7, 8, '128K tokens', 'Paid API', 'Paid', 'Built-in citation generation, enterprise RAG workflows', 'Slower subjective creative writing', 'Internal company wikis, customer support bots'),
+('Qwen 2.5 Max', 'qwen-2-5-max', 'Alibaba Cloud', 'The most advanced open-weights model from Alibaba. Competes heavily with GPT-4o.', 8, 9, '1M tokens', 'Open Source', 'Free', 'Phenomenal multilingual support, math, coding', 'Mostly optimized for Chinese/English syntax', 'Asian language translation, global coding apps'),
+('Phi-3-Mini', 'phi-3-mini', 'Microsoft', 'Microsoft\'s incredibly powerful Small Language Model (SLM) that runs on smartphones natively.', 10, 6, '128K tokens', 'Free (Open Source)', 'Free', 'Runs fully offline, zero API costs, very low memory footprint', 'Low parameter count means less vast knowledge', 'On-device mobile AI, offline PC apps');

@@ -1,0 +1,54 @@
+# ============================================================
+# AiZy — Enterprise robots.txt
+# Last updated: 2026-03-31
+# ============================================================
+
+User-agent: *
+Allow: /
+
+# Block admin, API, and utility paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /logs/
+Disallow: /tmp/
+Disallow: /includes/
+Disallow: /cgi-bin/
+Disallow: /uploads/*.sql
+Disallow: /new/
+
+# Block utility/auth pages (thin content, no SEO value)
+Disallow: /login
+Disallow: /signup
+Disallow: /verify
+Disallow: /forgot-password
+Disallow: /logout
+Disallow: /unsubscribe
+Disallow: /favorites
+
+# Block test/debug files
+Disallow: /test-*
+Disallow: /debug-*
+Disallow: /fix-*
+Disallow: /run-*
+Disallow: /generate-*
+
+# Block legacy .php direct access (clean URLs enforced via .htaccess)
+Disallow: /*.php$
+
+# Block query-heavy pagination beyond page 10 (reduce crawl waste)
+Disallow: /*?*page=1[0-9]
+Disallow: /*?*page=2[0-9]
+Disallow: /*?*page=3[0-9]
+Disallow: /*?*page=4[0-9]
+Disallow: /*?*page=5[0-9]
+
+# Block sort/filter parameter combinations (duplicate content)
+Disallow: /*?*sort=
+Disallow: /*?*pricing=
+Disallow: /*?*model_type=
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://aizy.digital/sitemap.php
